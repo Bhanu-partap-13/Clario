@@ -4,7 +4,7 @@
   <h3>Your AI-Powered Career Compass 🧭</h3>
   <p>Revolutionizing career guidance with 3D roadmaps, personalized AI agents, and real-time mentorship.</p>
 
-  [**Live Demo**](https://www.clarioo.live/auth) | [**Report Bug**](https://github.com/ritesh-sinha29/clario/issues) | [**Request Feature**](https://github.com/ritesh-sinha29/clario/issues)
+  [**Live Demo**](https://clario-lpu.vercel.app/auth) | [**Report Bug**](https://github.com/ritesh-sinha29/clario/issues) | [**Request Feature**](https://github.com/ritesh-sinha29/clario/issues)
 </div>
 
 ---
